@@ -43,7 +43,7 @@ application.yml de prometheus se indicaba que esa era la dirección en la que se
 ![Web prometheus](https://github.com/alechamed90/gateway/blob/main/capturas/2.jpg)
 
 Para asegurarnos que prometheus está bien configurado y ve bien al microservicio, que debe estar en ejecución y en el puerto 8080,
-vamos a status y target.
+vamos a status y targets.
 
 ![Status->Target](https://github.com/alechamed90/gateway/blob/main/capturas/3.jpg) 
 ![Ventana de target](https://github.com/alechamed90/gateway/blob/main/capturas/4.jpg)
