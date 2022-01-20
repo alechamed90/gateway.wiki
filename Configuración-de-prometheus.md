@@ -1,7 +1,3 @@
-Nos descargamos grafana de: https://grafana.com/grafana/download?platform=windows y lo instalamos.
-
-Nos descargamos prometheus server de: https://prometheus.io/download/ y lo descomprimimos en C:/
-
 Cuando tengamos los dos programas instalados, primero tendremos que ir a prometheus y configurarlo
 para que conecte con nuestro microservicio con actuator y prometheus. Para ello, vamos a la
 carpeta C:\prometheus-2.32.1.windows-amd64 (donde lo descomprimimos) y abrimos el application.yml.
