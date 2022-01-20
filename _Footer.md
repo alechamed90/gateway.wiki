@@ -1,1 +1,0 @@
-[Configuración de prometheus ->](https://github.com/alechamed90/gateway/wiki/2.-Configuraci%C3%B3n-de-prometheus)
